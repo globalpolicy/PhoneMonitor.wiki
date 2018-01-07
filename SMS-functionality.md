@@ -6,7 +6,7 @@
 
 > The position of the signature is irrelevant
 
-> Any command in an SMS must be written out as :
+> Any command in an SMS must be written out as :<br>
 > `Command_code->Parameter1->Parameter2->Parameter3 ...`
 
 
