@@ -1,5 +1,5 @@
 SMS based functionality:
-`
+
 * Every SMS intended as a command must contain the signature string ;;;;;///// in the message body
 * The signature indicates that the SMS is a command SMS; if absent, the SMS will not be processed
 * The position of the signature is irrelevant
@@ -52,4 +52,3 @@ SMS based functionality:
 *  If the location is to be sent to the same number through which the SMS has been sent to the device, don't provide the last parameter. Both the following will be valid:
 *  ";;;;;///// 4->10->1->"
 *  ";;;;;///// 4->10->1"
-`
